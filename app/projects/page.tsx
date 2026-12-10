@@ -137,6 +137,9 @@ export default async function ProjectsPage() {
       <section>
         <h2 className="mb-6 text-3xl font-bold">Personal Projects</h2>
         <ProjectGrid projects={personalProjects} />
+        <p className="mt-4 leading-relaxed text-muted-foreground">
+          Interested in seeing a demo? Reach out — these apps currently support a limited number of users.
+        </p>
       </section>
     </div>
   )
