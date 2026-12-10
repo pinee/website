@@ -8,6 +8,7 @@ interface Experience {
   date: string
   overview: string
   description: string[]
+  learnings: { title: string; detail: string }[]
 }
 
 const experiences: Experience[] = [
@@ -25,6 +26,16 @@ const experiences: Experience[] = [
       "Led 100+ high-priority developer escalations as the customer-facing owner, diagnosing API, webhook, and onboarding issues and coordinating Engineering, Product, and Operations through resolution.",
       "Defined product-health metrics across ticket resolution, escalations, and on-call volume; analyzed routing failures and implemented changes that reduced unnecessary on-call requests by 50%.",
     ],
+    learnings: [
+      {
+        title: "Navigating complexity",
+        detail: "Learned to influence without authority, align stakeholders with competing priorities, and drive outcomes in ambiguous, fast-paced environments.",
+      },
+      {
+        title: "Building from zero to one",
+        detail: "As an early team hire, learned to build products, establish processes, and create scalable operating structures from the ground up.",
+      },
+    ],
   },
   {
     company: "American Express",
@@ -37,6 +48,16 @@ const experiences: Experience[] = [
     description: [
       "Partnered with Marketing and Finance to diagnose budget forecasting inefficiencies; built a Random Forest model to identify spend-variance drivers, improving forecast accuracy by 20% and projecting a 10% cost reduction.",
       "Translated model outputs into insights on Platinum Card acquisition and qualification drivers; presented recommendations to senior leadership that informed allocation of a $3B+ annual marketing budget.",
+    ],
+    learnings: [
+      {
+        title: "Executive presence and storytelling",
+        detail: "Learned to distill complex analyses into compelling narratives, communicate recommendations confidently, and influence senior leadership.",
+      },
+      {
+        title: "Commercial thinking",
+        detail: "Developed a deeper understanding of connecting analytical insights with broader business strategy and investment decisions.",
+      },
     ],
   },
   {
@@ -53,6 +74,16 @@ const experiences: Experience[] = [
       "Owned Apple Card transaction fraud strategy, identifying 50+ variables and deploying targeted controls that delivered $70M in annual savings while holding decline rates flat at 35 bps.",
       "Redesigned the dispute investigation workflow around customer and agent pain points; automated case closure for false declines, reducing dispute volume by 50% and saving 15+ agent hours per week.",
     ],
+    learnings: [
+      {
+        title: "Platform thinking",
+        detail: "Learned to build scalable, reusable products that address immediate business needs while anticipating future use cases.",
+      },
+      {
+        title: "Strategic prioritization",
+        detail: "Developed the ability to balance customer experience, business impact, technical complexity, and risk when making product decisions.",
+      },
+    ],
   },
   {
     company: "Flipkart",
@@ -65,6 +96,16 @@ const experiences: Experience[] = [
     description: [
       "Developed a sales forecasting model for the Travel category ($30M annual revenue) using regression algorithms; paired forecasts with an inventory planning dashboard, improving budget-versus-actual sales accuracy by 50%.",
       "Built a portable Python codebase twice as fast as the existing system to restore reporting under a 12-hour deadline during the annual flagship sale, improving management visibility into $1B+ in revenue.",
+    ],
+    learnings: [
+      {
+        title: "Data-driven problem-solving",
+        detail: "Learned to break down ambiguous business problems into testable hypotheses and use data to challenge assumptions.",
+      },
+      {
+        title: "Technical depth",
+        detail: "Built a strong foundation in machine learning, statistical modeling, and Python programming, with an emphasis on translating models into tangible business outcomes.",
+      },
     ],
   },
 ]
@@ -87,9 +128,17 @@ export default function ExperiencePage() {
             <CardContent className="pt-4">
               <p className="mb-4 leading-relaxed">{exp.overview}</p>
               <h3 className="mb-2 font-semibold">Accomplishments</h3>
-              <ul className="mb-2 flex list-disc flex-col gap-2 pl-5 leading-relaxed">
+              <ul className="mb-4 flex list-disc flex-col gap-2 pl-5 leading-relaxed">
                 {exp.description.map((item) => (
                   <li key={item}>{item}</li>
+                ))}
+              </ul>
+              <h3 className="mb-2 font-semibold">Learnings</h3>
+              <ul className="flex list-disc flex-col gap-2 pl-5 leading-relaxed">
+                {exp.learnings.map((learning) => (
+                  <li key={learning.title}>
+                    <strong>{learning.title}:</strong> {learning.detail}
+                  </li>
                 ))}
               </ul>
             </CardContent>
