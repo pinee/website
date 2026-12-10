@@ -19,17 +19,31 @@ export default function Home() {
         </div>
         <div className="space-y-4">
           <p>
-            Hello! I'm Prutha Kale, a passionate MBA candidate at The Wharton School, University of Pennsylvania, with a
-            background in Data Science and Product Management. I have expertise in AI/ML, fraud detection, and product
-            development.
+            Hello! I'm Prutha Kale, a curious problem-solver and builder passionate about using technology to solve
+            complex, real-world problems.
           </p>
           <p>
-            I'm currently pursuing my MBA at The Wharton School, University of Pennsylvania, with a double major in
-            Entrepreneurship and Finance (STEM).
+            My career has taken me across aerospace engineering, data science, product management, and business
+            operations. What ties these experiences together is my love for navigating ambiguity, learning quickly, and
+            turning complex problems into meaningful solutions.
           </p>
           <p>
-            Prior to Wharton, I completed my B. Tech. and M. Tech in Aerospace Engineering from the Indian Institute of
-            Technology Kharagpur (IIT-KGP), where I graduated with a GPA of 9.04 and ranked 2nd in my department.
+            I'm currently at Bridge, a Stripe company, where I work at the intersection of AI, product, and customer
+            experience. Previously, at Goldman Sachs, I built financial technology products and leveraged machine
+            learning to solve large-scale fraud and risk challenges.
+          </p>
+          <p>
+            I hold an MBA from The Wharton School, University of Pennsylvania, with majors in Entrepreneurship and
+            Finance, and a dual degree in Aerospace Engineering from IIT Kharagpur, where I graduated second in my
+            department.
+          </p>
+          <p>
+            Beyond work, I'm an aspiring writer, a runner, an avid reader, and someone who enjoys exploring new places
+            and picking up new skills.
+          </p>
+          <p>
+            I'm particularly excited about the possibilities of applied AI, building products from the ground up, and
+            working with curious, ambitious people who enjoy solving hard problems.
           </p>
 
           <h3 className="text-xl font-semibold pt-2">Technical Skills</h3>

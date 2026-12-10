@@ -41,11 +41,6 @@ export default function RootLayout({
                   Research
                 </Link>
               </li>
-              <li>
-                <Link href="/blog" className="hover:text-gray-300">
-                  Blog
-                </Link>
-              </li>
             </ul>
           </nav>
         </header>
