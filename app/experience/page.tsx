@@ -86,7 +86,7 @@ export default function ExperiencePage() {
             </CardHeader>
             <CardContent className="pt-4">
               <p className="mb-4 leading-relaxed">{exp.overview}</p>
-              <h3 className="mb-2 font-semibold">Selected impact</h3>
+              <h3 className="mb-2 font-semibold">Accomplishments</h3>
               <ul className="mb-2 flex list-disc flex-col gap-2 pl-5 leading-relaxed">
                 {exp.description.map((item) => (
                   <li key={item}>{item}</li>
